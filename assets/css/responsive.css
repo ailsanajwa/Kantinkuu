@@ -1,0 +1,15 @@
+.desktop-only { display: block; }
+.mobile-only { display: none; }
+@media (max-width: 900px) {
+  .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .desktop-only { display: none; }
+  .mobile-only { display: block; }
+}
+@media (max-width: 640px) {
+  .grid-2, .grid-3 { grid-template-columns: 1fr; }
+  .hero-card { padding: 16px; }
+  .page-header { padding-top: 10px; }
+  .bottom-nav { bottom: 8px; padding: 8px 6px; }
+  .auth-card { margin: 20px auto; }
+  .vendor-card { flex-direction: column; align-items: flex-start; }
+}

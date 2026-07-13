@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Penjual - KantinKu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <link rel="stylesheet" href="assets/css/animation.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <div class="container fade-in">
+        <div class="auth-card">
+          <div class="brand" style="justify-content:center; margin-bottom: 10px;">
+            <div class="brand-badge"><i class="fa-solid fa-store"></i></div>
+            <div>
+              <div>Login Penjual</div>
+              <div class="muted">Kelola kantinmu</div>
+            </div>
+          </div>
+          <h2 style="text-align:center;">Masuk sebagai penjual</h2>
+          <form id="sellerLoginForm">
+            <input id="sellerEmail" type="email" placeholder="Email" required />
+            <input id="sellerPassword" type="password" placeholder="Password" required />
+            <div class="btn-wrap">
+              <button class="btn" type="submit">Masuk</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div id="toast" class="toast"></div>
+    <script type="module" src="assets/js/seller.js"></script>
+  </body>
+</html>

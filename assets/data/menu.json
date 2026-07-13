@@ -1,0 +1,45 @@
+{
+  "vendors": [
+    {
+      "id": "warung-sore",
+      "name": "Warung Sore",
+      "tagline": "Nasi, ayam, dan jajanan favorit",
+      "location": "Depan Gedung A",
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80",
+      "items": [
+        { "id": "ws-1", "name": "Nasi Ayam Geprek", "price": 18000, "category": "Makanan", "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80" },
+        { "id": "ws-2", "name": "Mie Goreng Spesial", "price": 15000, "category": "Makanan", "image": "https://images.unsplash.com/photo-1526318896980-cf78c088247c?auto=format&fit=crop&w=800&q=80" },
+        { "id": "ws-3", "name": "Jus Alpukat", "price": 12000, "category": "Minuman", "image": "https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=800&q=80" },
+        { "id": "ws-4", "name": "Kentang Goreng", "price": 8000, "category": "Snack", "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=800&q=80" }
+      ]
+    },
+    {
+      "id": "kopi-kampus",
+      "name": "Kopi Kampus",
+      "tagline": "Coffee break dan camilan santai",
+      "location": "Lobby Perpustakaan",
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80",
+      "items": [
+        { "id": "kk-1", "name": "Latte Ice", "price": 14000, "category": "Minuman", "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=80" },
+        { "id": "kk-2", "name": "Croissant", "price": 10000, "category": "Snack", "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80" },
+        { "id": "kk-3", "name": "Sandwich Tuna", "price": 17000, "category": "Makanan", "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=800&q=80" },
+        { "id": "kk-4", "name": "Americano", "price": 11000, "category": "Minuman", "image": "https://images.unsplash.com/photo-1497515114629-f71d768fd07c?auto=format&fit=crop&w=800&q=80" }
+      ]
+    },
+    {
+      "id": "sushi-bowl",
+      "name": "Sushi Bowl",
+      "tagline": "Paket sehat dan praktis",
+      "location": "Dekat Masjid",
+      "rating": 4.9,
+      "image": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=900&q=80",
+      "items": [
+        { "id": "sb-1", "name": "Salmon Bowl", "price": 22000, "category": "Makanan", "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=80" },
+        { "id": "sb-2", "name": "Matcha Latte", "price": 13000, "category": "Minuman", "image": "https://images.unsplash.com/photo-1499638673689-79a0b5115d87?auto=format&fit=crop&w=800&q=80" },
+        { "id": "sb-3", "name": "Onigiri", "price": 9000, "category": "Snack", "image": "https://images.unsplash.com/photo-1613545325278-f24b0cae1224?auto=format&fit=crop&w=800&q=80" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home - KantinKu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <link rel="stylesheet" href="assets/css/animation.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <div class="container screen">
+        <div class="page-header">
+          <div>
+            <div class="page-title">Hai, <span id="userName">User</span></div>
+            <div class="page-subtitle">Mau makan apa hari ini?</div>
+          </div>
+          <div class="brand-badge"><i class="fa-solid fa-bowl-food"></i></div>
+        </div>
+        <div class="hero-card slide-up">
+          <h1>Promo spesial hari ini</h1>
+          <p>Dapatkan diskon khusus untuk semua menu favoritmu di kantin kampus.</p>
+        </div>
+        <div class="search-box mt-2">
+          <i class="fa-solid fa-search"></i>
+          <input id="searchInput" placeholder="Cari makanan atau kantin" />
+        </div>
+        <div class="section-title">
+          <div class="page-title">Daftar Kantin</div>
+          <div class="muted">Pilih favoritmu</div>
+        </div>
+        <div id="vendorList" class="grid"></div>
+        <div class="section-title">
+          <div class="page-title">Rekomendasi</div>
+          <div class="muted">Menu populer</div>
+        </div>
+        <div id="recommendationList" class="grid grid-2"></div>
+      </div>
+      <nav class="bottom-nav">
+        <a class="active" href="home.html"><i class="fa-solid fa-house"></i><span>Beranda</span></a>
+        <a href="order.html"><i class="fa-solid fa-receipt"></i><span>Pesanan</span></a>
+        <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i><span>Keranjang</span><span id="cartCount" class="badge"></span></a>
+        <a href="profile.html"><i class="fa-solid fa-user"></i><span>Akun</span></a>
+      </nav>
+    </div>
+    <div id="toast" class="toast"></div>
+    <script type="module" src="assets/js/home.js"></script>
+  </body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard Penjual - KantinKu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <link rel="stylesheet" href="assets/css/animation.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <div class="container screen">
+        <div class="page-header">
+          <div>
+            <div class="page-title">Dashboard</div>
+            <div class="page-subtitle">Ringkasan penjualan hari ini</div>
+          </div>
+          <a href="seller-profile.html" class="btn ghost">Profil</a>
+        </div>
+        <div class="grid grid-2">
+          <div class="card stat-card"><h3 id="todayOrders">0</h3><div class="muted">Pesanan Hari Ini</div></div>
+          <div class="card stat-card"><h3 id="processingOrders">0</h3><div class="muted">Sedang Diproses</div></div>
+          <div class="card stat-card"><h3 id="totalSales">Rp 0</h3><div class="muted">Total Penjualan</div></div>
+          <div class="card stat-card"><h3 id="rating">4.8</h3><div class="muted">Rating</div></div>
+        </div>
+        <div class="section-title">
+          <div class="page-title">Pesanan Terbaru</div>
+          <a href="seller-orders.html" class="muted">Lihat semua</a>
+        </div>
+        <div id="recentOrders"></div>
+      </div>
+    </div>
+    <script type="module" src="assets/js/seller.js"></script>
+  </body>
+</html>

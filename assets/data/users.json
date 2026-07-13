@@ -1,0 +1,4 @@
+[
+  { "id": 1, "name": "Ayu Lestari", "email": "ayu@kantinku.com", "password": "123456", "address": "Asrama Putri Blok B", "phone": "081234567890" },
+  { "id": 2, "name": "Rian Putra", "email": "rian@kantinku.com", "password": "123456", "address": "Kos Merpati 2", "phone": "082345678901" }
+]

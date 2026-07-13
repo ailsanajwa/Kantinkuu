@@ -1,0 +1,4 @@
+.fade-in { animation: fadeIn .35s ease; }
+.slide-up { animation: slideUp .35s ease; }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes slideUp { from { transform: translateY(8px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }

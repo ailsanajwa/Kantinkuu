@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profil - KantinKu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <link rel="stylesheet" href="assets/css/animation.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <div class="container screen">
+        <div class="page-header">
+          <div>
+            <div class="page-title">Profil</div>
+            <div class="page-subtitle">Kelola akunmu</div>
+          </div>
+          <a href="home.html" class="btn ghost">Kembali</a>
+        </div>
+        <div class="card profile-item">
+          <div class="d-flex">
+            <img class="avatar" id="profileAvatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80" alt="avatar" />
+            <div>
+              <h3 id="profileName">Nama User</h3>
+              <div class="muted" id="profileEmail">email@example.com</div>
+            </div>
+          </div>
+        </div>
+        <div class="card profile-item mt-2">
+          <div class="space-between"><span>Alamat</span><strong id="profileAddress">-</strong></div>
+        </div>
+        <div class="card profile-item mt-2">
+          <div class="space-between"><span>Riwayat Pesanan</span><a href="order.html">Lihat</a></div>
+        </div>
+        <div class="card profile-item mt-2">
+          <div class="space-between"><span>Voucher</span><span class="badge">2 Aktif</span></div>
+        </div>
+        <div class="card profile-item mt-2">
+          <div class="space-between"><span>FAQ</span><span><i class="fa-solid fa-chevron-right"></i></span></div>
+        </div>
+        <div class="card profile-item mt-2">
+          <div class="space-between"><span>Pengaturan</span><span><i class="fa-solid fa-sliders"></i></span></div>
+        </div>
+        <div class="btn-wrap mt-2">
+          <button class="btn secondary" id="logoutBtn">Logout</button>
+        </div>
+      </div>
+      <nav class="bottom-nav">
+        <a href="home.html"><i class="fa-solid fa-house"></i><span>Beranda</span></a>
+        <a href="order.html"><i class="fa-solid fa-receipt"></i><span>Pesanan</span></a>
+        <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i><span>Keranjang</span><span id="cartCount" class="badge"></span></a>
+        <a class="active" href="profile.html"><i class="fa-solid fa-user"></i><span>Akun</span></a>
+      </nav>
+    </div>
+    <div id="toast" class="toast"></div>
+    <script type="module" src="assets/js/profile.js"></script>
+  </body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "email": "seller@kantinku.com",
+  "password": "123456",
+  "name": "Kantin Sore",
+  "description": "Kantin kampus yang menyediakan makanan cepat saji dengan bahan segar.",
+  "hours": "08.00 - 20.00",
+  "location": "Area Tengah Kampus",
+  "image": "https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&q=80"
+}

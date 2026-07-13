@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profil Kantin - KantinKu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <link rel="stylesheet" href="assets/css/animation.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <div class="container screen">
+        <div class="page-header">
+          <div>
+            <div class="page-title">Profil Kantin</div>
+            <div class="page-subtitle">Atur identitas kantinmu</div>
+          </div>
+          <a href="seller-dashboard.html" class="btn ghost">Dashboard</a>
+        </div>
+        <div class="card profile-item">
+          <div class="d-flex">
+            <img class="avatar" id="sellerAvatar" src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=200&q=80" alt="seller" />
+            <div>
+              <h3 id="sellerName">Nama Kantin</h3>
+              <div class="muted" id="sellerDescription">Deskripsi</div>
+            </div>
+          </div>
+        </div>
+        <div class="card profile-item mt-2">
+          <div class="space-between"><span>Jam Operasional</span><strong id="sellerHours">-</strong></div>
+        </div>
+        <div class="card profile-item mt-2">
+          <div class="space-between"><span>Lokasi</span><strong id="sellerLocation">-</strong></div>
+        </div>
+        <div class="btn-wrap mt-2">
+          <button class="btn" id="editSellerProfile">Edit Profil</button>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="assets/js/seller.js"></script>
+  </body>
+</html>

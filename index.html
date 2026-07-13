@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KantinKu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <link rel="stylesheet" href="assets/css/animation.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <div class="container fade-in">
+        <div class="auth-card">
+          <div class="brand" style="justify-content:center; margin-bottom: 10px;">
+            <div class="brand-badge"><i class="fa-solid fa-bowl-food"></i></div>
+            <div>
+              <div>KantinKu</div>
+              <div class="muted">Pre Order Makanan Kantin Kampus</div>
+            </div>
+          </div>
+          <h2 style="text-align:center;">Masuk ke akun Anda</h2>
+          <p class="muted" style="text-align:center;">Pesan makanan favoritmu sebelum kelas dimulai.</p>
+          <form id="loginForm">
+            <input id="email" type="email" placeholder="Email" required />
+            <input id="password" type="password" placeholder="Password" required />
+            <div class="btn-wrap">
+              <button class="btn" type="submit">Masuk</button>
+            </div>
+            <div class="btn-wrap mt-2">
+              <button class="btn secondary" id="registerBtn" type="button">Daftar</button>
+            </div>
+            <div class="btn-wrap mt-2">
+              <a class="btn ghost" href="seller-login.html">Masuk Sebagai Penjual</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div id="toast" class="toast"></div>
+    <div id="modal" class="modal"></div>
+    <script type="module" src="assets/js/app.js"></script>
+  </body>
+</html>

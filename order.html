@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pesanan - KantinKu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <link rel="stylesheet" href="assets/css/animation.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <div class="container screen">
+        <div class="page-header">
+          <div>
+            <div class="page-title">Tracking Pesanan</div>
+            <div class="page-subtitle">Pantau status pesananmu</div>
+          </div>
+          <a href="home.html" class="btn ghost">Kembali</a>
+        </div>
+        <div id="activeOrder"></div>
+        <div class="section-title">
+          <div class="page-title">Riwayat</div>
+          <div class="muted">Pesanan sebelumnya</div>
+        </div>
+        <div id="orderHistory"></div>
+      </div>
+      <nav class="bottom-nav">
+        <a href="home.html"><i class="fa-solid fa-house"></i><span>Beranda</span></a>
+        <a class="active" href="order.html"><i class="fa-solid fa-receipt"></i><span>Pesanan</span></a>
+        <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i><span>Keranjang</span><span id="cartCount" class="badge"></span></a>
+        <a href="profile.html"><i class="fa-solid fa-user"></i><span>Akun</span></a>
+      </nav>
+    </div>
+    <div id="toast" class="toast"></div>
+    <script type="module" src="assets/js/order.js"></script>
+  </body>
+</html>
